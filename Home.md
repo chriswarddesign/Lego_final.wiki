@@ -6,7 +6,7 @@
 
 2 Build app to an android or IOS device. 
 
-3 Launch app and scan a mining marker to begin. 
+3 Launch app and scan a minfig marker to begin. 
 
 
 _For any other queries please contact chris.ward@whitespacers.com_
